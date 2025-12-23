@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Identity Generator</title>
+    <link href="./styles.css" rel="stylesheet" />
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Генератор Личности</h1>
+
+        <button id="generateBtn" class="btn">Получить новую личность</button>
+        <div id="errorMsg" class="error">Ошибка загрузки данных!</div>
+
+        <div id="result">
+            <div class="profile-header">
+                <img id="userImg" src="" alt="Avatar" class="avatar">
+                <h2 id="userName">Имя Фамилия</h2>
+                <p><span id="userAge">0</span> лет, <span id="userCity">Город</span></p>
+            </div>
+
+            <div class="info-block">
+                <h3>🌍 Страна</h3>
+                <p>
+                    <strong>Название:</strong> <span id="countryName"></span>
+                    <img id="countryFlag" src="" alt="flag" class="flag-img">
+                </p>
+                <p><strong>Столица:</strong> <span id="capital"></span></p>
+                <p><strong>Население:</strong> <span id="population"></span> чел.</p>
+            </div>
+
+            <div class="info-block">
+                <h3>💰 Курс валют</h3>
+                <p>Валюта: <strong id="currencyCode">USD</strong></p>
+                <p>1 <span class="base-curr"></span> = <span id="rateUsd"></span> USD</p>
+                <p>1 <span class="base-curr"></span> = <span id="rateKzt"></span> KZT</p>
+            </div>
+
+            <div class="info-block">
+                <h3>📰 Последние новости</h3>
+                <div id="newsList"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js">
+    </script>
+</body>
+
+</html>
